@@ -1,0 +1,3 @@
+fprintf('Bandwidth: %.2f Hz\n', bandwidth);
+fprintf('Shannon Capacity: %.2f bps\n', Capacity);
+fprintf('Required Signal Levels L: %.2f\n', L);
